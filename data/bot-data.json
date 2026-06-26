@@ -1,0 +1,69 @@
+{
+  "lockedNames": [
+    {
+      "userId": "1510937457984536576",
+      "nickname": "pute a para",
+      "lockedAt": 1782491517268
+    }
+  ],
+  "dailyModeration": [],
+  "tickets": [
+    {
+      "channelId": null,
+      "userId": "1444744210166059121",
+      "createdAt": 1782491917366,
+      "closed": true,
+      "status": "rejected",
+      "requestChannelId": "1494417252332863629",
+      "requestMessageId": "1520106019370307726",
+      "requestId": "1444744210166059121-1782491916864",
+      "acceptedBy": null
+    },
+    {
+      "channelId": null,
+      "userId": "1444744210166059121",
+      "createdAt": 1782491944281,
+      "closed": true,
+      "status": "rejected",
+      "requestChannelId": "1494417252332863629",
+      "requestMessageId": "1520106132331303033",
+      "requestId": "1444744210166059121-1782491943883",
+      "acceptedBy": null
+    },
+    {
+      "channelId": null,
+      "userId": "548425760721993779",
+      "createdAt": 1782492181158,
+      "closed": true,
+      "status": "rejected",
+      "requestChannelId": "1494417252332863629",
+      "requestMessageId": "1520107125894807555",
+      "requestId": "548425760721993779-1782492180730",
+      "acceptedBy": null
+    },
+    {
+      "channelId": null,
+      "userId": "1444744210166059121",
+      "createdAt": 1782492240745,
+      "closed": true,
+      "status": "rejected",
+      "requestChannelId": "1494417252332863629",
+      "requestMessageId": "1520107375900754205",
+      "requestId": "1444744210166059121-1782492240333",
+      "acceptedBy": null
+    },
+    {
+      "channelId": "1520109859826045138",
+      "userId": "1444744210166059121",
+      "createdAt": 1782492377311,
+      "closed": true,
+      "status": "rejected",
+      "requestChannelId": "1499133900562370711",
+      "requestMessageId": "1520107948381048954",
+      "requestId": "1444744210166059121-1782492376859",
+      "acceptedBy": "1444744210166059121"
+    }
+  ],
+  "ticketCategoryId": "1497874212810002462",
+  "ticketRequestChannelId": "1499133900562370711"
+}
